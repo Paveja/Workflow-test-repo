@@ -2,6 +2,15 @@
 
 
 def add(a, b):
+    """Return the sum of two numbers.
+
+    Args:
+        a: The first addend.
+        b: The second addend.
+
+    Returns:
+        The result of ``a + b``.
+    """
     return a + b
 
 
