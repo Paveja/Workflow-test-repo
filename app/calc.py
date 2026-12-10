@@ -2,6 +2,10 @@
 
 
 def add(a, b):
+    """Return the sum of a and b.
+
+    Works for any operands that support the + operator, such as numbers or strings.
+    """
     return a + b
 
 
@@ -14,7 +18,6 @@ def is_even(n):
 
 
 def average(numbers):
-    # KNOWN BUG (on purpose): an empty list raises ZeroDivisionError.
-    # Expected behaviour is to return 0. The Developer agent is asked to fix this
-    # in the "run tests > fix > rerun tests" workflows (test cases 32 and 35).
+    if not numbers:
+        return 0
     return sum(numbers) / len(numbers)
