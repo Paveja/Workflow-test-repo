@@ -11,3 +11,4 @@ def word_count(text):
 
 def shout(text):
     return text.upper() + "!"
+# lint check   
